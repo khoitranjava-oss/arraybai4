@@ -19,6 +19,7 @@ int main(int argc, char const *argv[])
     printf("enter the n:");
     scanf("%d",&n);
     int numbers[n];
+    int found=-1;
     // fix bugs
     for(int i=0;i<n;i++){
         printf("number[%d]:",i);
@@ -27,7 +28,11 @@ int main(int argc, char const *argv[])
     for(int i=0;i<sizeof(numbers)/sizeof(numbers[0]);i++){
         if(checkPrimre(numbers[i])==1){
             printf("%d\t",numbers[i]);
+            found=1;
         }
+    }
+     if(found==-1){
+          printf("mang khong co so nguyen to");
     }
     return 0;
 }
